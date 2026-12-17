@@ -37,4 +37,4 @@ It allow users to register, log and access different application features.
 
 ## Project Goal
 To develop a user-friendly mobile application that provides
-easy access to different features and services
+easy access to different features and services.
